@@ -3,13 +3,11 @@
 태양광 운영 레포트 작업실, 현장 점검, 문서 보관함을 제공하는 정적 웹앱입니다.
 실측 데이터 연결 없이 **가상 시연 데이터**로 동작합니다.
 
-## 수정본 전달 및 원본 적용
+## 프로젝트
 
-이 저장소는 [agliotomato/heliocone](https://github.com/agliotomato/heliocone)의 UI/UX 개선본입니다. `main` 브랜치에 자동 재생 인트로, 새 운영 워크스페이스, 현재 한국 날짜와 시계가 모두 포함되어 있습니다.
+이 저장소의 `main`에는 자동 재생 인트로, 운영 워크스페이스, 한국 날짜와 시계가 포함되어 있습니다.
 
-원본 제작자는 [원본과 변경 사항 비교](https://github.com/agliotomato/heliocone/compare/main...wnsgus00114-droid:heliocone:main)에서 내용을 검토한 뒤 원본 `main`에 반영할 수 있습니다. 기존 Git 기록을 유지했으며, 원본의 `main` 루트를 사용하는 GitHub Pages 배포 구조에 맞춰져 있습니다.
-
-파일로 적용할 경우 `index.html`, `desk.css`, `desk.js`, `model.js`, `mark.svg`와 새로 추가된 `entry.css`, `entry.js`를 함께 반영해 주세요. 별도 설치나 빌드는 필요하지 않습니다. 원본 저장소와 공개 사이트는 이 포크에 저장하는 것만으로 변경되지 않습니다.
+`index.html`을 루트로 배포하는 GitHub Pages 구조를 사용합니다. 별도 설치나 빌드는 필요하지 않습니다.
 
 ## 실행
 
@@ -19,7 +17,7 @@
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-빌드나 런타임 패키지 설치가 필요하지 않습니다. 기존 GitHub Pages의 루트 배포 구조를 그대로 사용할 수 있습니다.
+빌드나 런타임 패키지 설치가 필요하지 않습니다. GitHub Pages의 루트 배포 구조를 그대로 사용할 수 있습니다.
 
 ## 인터랙티브 인트로
 
@@ -80,9 +78,6 @@ python3 scripts/package.py /absolute/path/to/output
 
 [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)의 운영 대시보드 검색과 접근성·반응형 가이드를 적용했습니다. 외부 폰트, 이미지 API, 분석 도구 또는 런타임 CDN 의존성은 없습니다.
 
-## 원본
+## 변경 이력
 
-https://github.com/agliotomato/heliocone
-
-원본 기준 커밋: `f47963e` — Show site B preview and inspection handoff.
-원본 GitHub 저장소와 공개 사이트에는 아직 배포하지 않았습니다.
+UI/UX 개선은 [PR #1](https://github.com/agliotomato/heliocone/pull/1)에서 반영했습니다. 기존 기준 커밋은 `f47963e`입니다.
